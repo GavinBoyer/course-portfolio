@@ -243,8 +243,8 @@ a {
 }
 
 .collection-card {
-    border: 5px groove cornflowerblue;
-    background-color: lightsteelblue;
+    border: 5px groove var(--accent-color);
+    background-color: var(--section-color);
     padding: 16px;
     flex-grow: 1;
     flex-shrink: 1;
@@ -255,16 +255,17 @@ a {
 .collection-grid {
     margin: 12px 0;
     gap: 16px;
-    border: cornflowerblue groove 5px;
+    border: var(--accent-color) 5px;
     display: flex;
     flex-wrap: wrap;
+    background-color: var(--background-color);
 }
 
 .collection-card img {
     width: 100%;
     height: auto;
     display: block;
-    border: 1px solid rgba(0, 0, 0, 0.25);
+    border: 1px solid var(--accent-color-02);
     margin-bottom: 16px;
 }
 
@@ -274,6 +275,7 @@ a {
     margin-top: 0;
     margin-bottom: 8px;
     line-height: 1.2;
+    font-family: var(--font-main);
 }
 
 .collection-card .details {
@@ -281,10 +283,13 @@ a {
     color: rgba(0, 0, 0, 0.6);
     margin-bottom: 16px;
     font-style: italic;
+    font-family: var(--font-main);
 }
 
 .collection-card .description {
     font-size: 16px;
     margin-bottom: 0;
     line-height: 1.6;
+    color: var(--primary-color);
+    font-family: var(--font-main);
 }
