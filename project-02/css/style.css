@@ -326,7 +326,7 @@ input{
 }
 
 .palo-duro img {
-    max-width: 100%;
+    max-width: 96%;
     height: auto;
     border: 3px groove var(--accent-color-02);
     border-radius: 12px;
@@ -334,7 +334,7 @@ input{
 }
 
 .yoyo img {
-    max-width: 100%;
+    max-width: 96%;
     height: auto;
     border: 3px groove var(--accent-color-02);
     border-radius: 12px;
@@ -342,7 +342,7 @@ input{
 }
 
 .catfishing-basics img {
-    max-width: 100%;
+    max-width: 96%;
     height: auto;
     border: 4px groove var(--accent-color);
     border-radius: 12px;
@@ -350,7 +350,7 @@ input{
 }
 
 .fishing-every-day img {
-    max-width: 100%;
+    max-width: 96%;
     height: auto;
     border: 4px groove var(--accent-color);
     border-radius: 12px;
