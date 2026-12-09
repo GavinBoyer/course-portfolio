@@ -313,3 +313,9 @@ input{
     background-color: var(--section-color);
     border-radius: 12px;
 }
+
+.message{
+    flex-basis: 400px;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
