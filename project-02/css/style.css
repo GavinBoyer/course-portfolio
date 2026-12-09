@@ -309,6 +309,7 @@ input{
 .contact{
     text-align:center;
     margin: 20px;
+    padding: 12px;
     border: 4px ridge var(--accent-color);
     background-color: var(--section-color);
     border-radius: 12px;
@@ -363,7 +364,21 @@ input{
     flex-shrink: 1;
     border: 4px ridge var(--accent-color);
     margin: 20px;
+    padding: 12px;
     background-color: var(--section-color);
     color: var(--primary-color);
     border-radius: 12px;
+}
+
+.fishing {
+    color: var(--primary-color);
+    background-color: var(--section-color);
+    border: 4px ridge var(--accent-color);
+    padding: 12px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 12px;
+    flex-basis: 500px;
+    flex-grow: 1;
+    flex-shrink: 1;
 }
