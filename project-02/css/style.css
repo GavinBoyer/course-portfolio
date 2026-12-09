@@ -295,3 +295,21 @@ a {
     color: var(--primary-color);
     font-family: var(--font-main);
 }
+
+input{
+    font-family: var(--font-main);
+    color: var(--primary-color);
+    border-radius: 12px;
+    flex-basis: 200px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 20px;
+}
+
+.contact{
+    justify-content: center;
+    margin: 20px;
+    border: 4px ridge var(--accent-color);
+    background-color: var(--section-color);
+    border-radius: 12px;
+}
