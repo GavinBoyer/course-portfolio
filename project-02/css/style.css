@@ -326,36 +326,54 @@ input{
     border-radius: 12px;
 }
 
+.palo-duro {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 20px;
+}
+
 .palo-duro img {
-    max-width: 96%;
+    max-width: 100%;
     height: auto;
     border: 3px groove var(--accent-color-02);
     border-radius: 12px;
-    margin: 20px;
 }
 
+.yoyo {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 20px;
+}
 .yoyo img {
-    max-width: 96%;
+    max-width: 100%;
     height: auto;
     border: 3px groove var(--accent-color-02);
     border-radius: 12px;
-    margin: 20px;
 }
 
+.catfishing-basics {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 20px;
+}
 .catfishing-basics img {
-    max-width: 96%;
+    max-width: 100%;
     height: auto;
     border: 4px groove var(--accent-color);
     border-radius: 12px;
+}
+
+.fishing-every-day {
+    flex-grow: 1;
+    flex-shrink: 1;
     margin: 20px;
 }
 
 .fishing-every-day img {
-    max-width: 96%;
+    max-width: 100%;
     height: auto;
     border: 4px groove var(--accent-color);
     border-radius: 12px;
-    margin: 20px;
 }
 
 .project-page {
