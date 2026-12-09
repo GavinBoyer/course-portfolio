@@ -307,15 +307,38 @@ input{
 }
 
 .contact{
-    justify-content: center;
+    text-align:center;
     margin: 20px;
     border: 4px ridge var(--accent-color);
     background-color: var(--section-color);
     border-radius: 12px;
 }
 
-.message{
-    flex-basis: 400px;
+.about {
+    text-align: center;
     flex-grow: 1;
     flex-shrink: 1;
+    border: 4px ridge var(--accent-color);
+    margin: 20px;
+    background-color: var(--section-color);
+    color: var(--primary-color);
+    border-radius: 12px;
+}
+
+.palo-duro {
+    flex-basis: 400px;
+    flex-shrink: 1;
+    flex-grow: 1;
+    border: 3pc groove var(--accent-color-02);
+    border-radius: 12px;
+    margin: 20px;
+}
+
+.yoyo {
+    flex-basis: 400px;
+    flex-shrink: 1;
+    flex-grow: 1;
+    border: 3pc groove var(--accent-color-02);
+    border-radius: 12px;
+    margin: 20px;
 }
