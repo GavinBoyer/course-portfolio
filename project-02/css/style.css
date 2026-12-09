@@ -313,6 +313,8 @@ input{
     border: 4px ridge var(--accent-color);
     background-color: var(--section-color);
     border-radius: 12px;
+    flex-grow: 1;
+    flex-shrink: 1;
 }
 
 .about {
