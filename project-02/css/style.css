@@ -382,3 +382,19 @@ input{
     flex-grow: 1;
     flex-shrink: 1;
 }
+
+.skill-page {
+    color: var(--primary-color);
+    background-color: var(--section-color);
+    border: 4px ridge var(--accent-color);
+    padding: 12px;
+    margin: 20px;
+    border-radius: 12px;
+    flex-basis: 500px;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.skill-page h2 {
+    text-align: center;
+}
