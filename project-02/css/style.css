@@ -326,19 +326,17 @@ input{
 }
 
 .palo-duro {
-    flex-basis: 400px;
-    flex-shrink: 1;
-    flex-grow: 1;
-    border: 3pc groove var(--accent-color-02);
+    max-width: 100%;
+    height: auto;
+    border: 3px groove var(--accent-color-02);
     border-radius: 12px;
     margin: 20px;
 }
 
 .yoyo {
-    flex-basis: 400px;
-    flex-shrink: 1;
-    flex-grow: 1;
-    border: 3pc groove var(--accent-color-02);
+    max-width: 100%;
+    height: auto;
+    border: 3px groove var(--accent-color-02);
     border-radius: 12px;
     margin: 20px;
 }
